@@ -22,3 +22,9 @@ Example: `./reverse hello` prints `olleh`.
 number of arguments.
 
 Hosted on GitHub.
+
+## Clean
+
+```
+make fclean
+```
