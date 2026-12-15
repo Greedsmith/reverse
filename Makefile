@@ -7,7 +7,7 @@ SRC	=	src/main.c	\
 
 OBJ	=	$(SRC:.c=.o)
 
-CFLAGS	=	-Wall -Wextra -Werror -I include
+CFLAGS	=	-Wall -Wextra -Wshadow -Werror -I include
 
 all:	$(NAME)
 
